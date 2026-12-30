@@ -3,12 +3,9 @@ class Solution:
         """
         Do not return anything, modify s in-place instead.
         """
-        l=0
-        r=len(s)-1
-        while l<r:
-            temp=s[l]
-            s[l]=s[r]
-            s[r]=temp
-            l+=1
-            r-=1
-        return s    
+        def reverse(first,last):
+            if first>=last:
+                return 
+            s[first],s[last]=s[last],s[first]
+            reverse(first+1,last-1)
+        reverse(0,len(s)-1)                
