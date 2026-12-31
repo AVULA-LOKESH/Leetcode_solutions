@@ -4,5 +4,5 @@ class Solution:
         index=0
         while len(friends)>1:
             index=(index+k-1)%len(friends)
-            friends.remove(friends[index]) #use pop also instead remove
+            friends.pop(index) #use pop also instead remove
         return friends[0]
